@@ -3,6 +3,7 @@ using Lab2.DataAccess.Interfaces;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Identity.Client.NativeInterop;
 
 namespace Lab4.WebApi.Controllers
 {
@@ -21,6 +22,14 @@ namespace Lab4.WebApi.Controllers
         public IEnumerable<Student> GetStudents()
         {
             return _repo.GetAll();
+        }
+
+        [HttpGet("Search")]
+        public IEnumerable<Student> SearchStudents([FromQuery] string? code,
+            [FromQuery] string? name,
+            [FromQuery] string? surname)
+        {
+            return _repo.Search(code, name, surname);
         }
 
         [HttpGet("{id}")]

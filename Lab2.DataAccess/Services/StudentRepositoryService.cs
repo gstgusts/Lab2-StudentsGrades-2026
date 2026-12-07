@@ -17,6 +17,11 @@ namespace Lab2.DataAccess.Services
             return _dbContext.Students.Include(s => s.Grades).ToList();
         }
 
+        public IEnumerable<Subject> GetSubjects()
+        {
+            return _dbContext.Subjects.ToList();
+        }
+
         public IEnumerable<Student> Search(string? code, string? name, string? surname)
         {
             var query = _dbContext.Students.Include(s => s.Grades).AsQueryable();

@@ -10,5 +10,6 @@
         void Update(Student student);
         void Delete(int id);
         IEnumerable<Grade> GetGradesByStudentId(int studentId);
+        IEnumerable<Subject> GetSubjects();
     }
 }
