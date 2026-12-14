@@ -29,6 +29,7 @@ namespace Lab4.WebApi
             builder.Services.AddDbContext<StudentDbContext>(o => o.UseSqlServer(cs));
 
             builder.Services.AddScoped<IStudentRepository, StudentRepositoryService>();
+            builder.Services.AddScoped<IGradeRepository, GradeRepositoryService>();
 
             // enable cors
             builder.Services.AddCors(o =>

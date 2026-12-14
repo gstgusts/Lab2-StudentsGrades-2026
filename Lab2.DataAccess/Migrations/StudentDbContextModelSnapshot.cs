@@ -37,7 +37,7 @@ namespace Lab2.DataAccess.Migrations
                     b.Property<DateTime?>("Date")
                         .HasColumnType("datetime2");
 
-                    b.Property<int?>("StudentId")
+                    b.Property<int>("StudentId")
                         .HasColumnType("int");
 
                     b.Property<int>("SubjectId")
@@ -109,7 +109,9 @@ namespace Lab2.DataAccess.Migrations
                 {
                     b.HasOne("Lab2.DataAccess.Student", null)
                         .WithMany("Grades")
-                        .HasForeignKey("StudentId");
+                        .HasForeignKey("StudentId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
 
                     b.HasOne("Lab2.DataAccess.Subject", "Subject")
                         .WithMany()

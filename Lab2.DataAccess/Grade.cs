@@ -15,9 +15,14 @@ namespace Lab2.DataAccess
         [StringLength(200)]
         public string? Comment { get; set; }
 
-        [Required]
-        public Subject Subject { get; set; } = null!;
+        public Subject? Subject { get; set; }
 
         public DateTime? Date { get; set; }
+
+        [Required]
+        public int StudentId { get; set; }
+
+        [Required]
+        public int SubjectId { get; set; }
     }
 }
