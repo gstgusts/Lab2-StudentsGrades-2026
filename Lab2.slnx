@@ -6,4 +6,14 @@
   <Project Path="Lab4.WebApi/Lab4.WebApi.csproj" Id="182f5cd9-8834-4e18-875f-341c7ea5ca1e" />
   <Project Path="Lab4.WpfComponents/Lab4.WpfComponents.csproj" Id="204b5b61-aa19-42ca-ba79-52f36c1c50a7" />
   <Project Path="Lab4.WpfStudents/Lab4.WpfStudents.csproj" Id="23d72a8e-cb54-4942-bc62-0659728ef900" />
+  <Project Path="Lab6.React-v1/lab6.react-v1.client/lab6.react-v1.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="Lab6.React-v1/Lab6.React-v1.Server/Lab6.React-v1.Server.csproj" Id="14054a55-cff4-44a0-8e61-a3794f7cb3ee" />
+  <Project Path="Lab6.Vue-v1/lab6.vue-v1.client/lab6.vue-v1.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="Lab6.Vue-v1/Lab6.Vue-v1.Server/Lab6.Vue-v1.Server.csproj" Id="ab6b899e-71ff-4a5e-bf02-812fed981d4b" />
 </Solution>

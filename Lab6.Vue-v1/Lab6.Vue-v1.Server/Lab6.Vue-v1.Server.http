@@ -1,0 +1,6 @@
+@Lab6.Vue_v1.Server_HostAddress = http://localhost:5225
+
+GET {{Lab6.Vue_v1.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
