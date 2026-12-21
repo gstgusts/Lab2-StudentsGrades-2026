@@ -1,0 +1,98 @@
+.students {
+  padding: 32px;
+  text-align: left;
+}
+
+.students h1 {
+  color: var(--text-h);
+  margin: 0 0 24px;
+}
+
+.students table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.students th,
+.students td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.students th {
+  color: var(--text-h);
+  font-weight: 600;
+}
+
+.students .error {
+  color: #d33;
+}
+
+.students .search {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.students .search input {
+  flex: 1 1 140px;
+  padding: 6px 10px;
+  font: inherit;
+  color: var(--text-h);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.students .search button {
+  padding: 6px 16px;
+  font: inherit;
+  color: var(--text-h);
+  background: var(--accent-bg);
+  border: 1px solid var(--accent-border);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.students td button,
+.grades header button {
+  padding: 4px 12px;
+  font: inherit;
+  font-size: 0.9em;
+  color: var(--text-h);
+  background: var(--accent-bg);
+  border: 1px solid var(--accent-border);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.students tr.selected td {
+  background: var(--accent-bg);
+}
+
+.grades {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+
+.grades header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.grades h2 {
+  margin: 0;
+  color: var(--text-h);
+  font-size: 1.2em;
+}
+
+.grades .average {
+  margin-top: 12px;
+  font-weight: 600;
+  color: var(--text-h);
+}
