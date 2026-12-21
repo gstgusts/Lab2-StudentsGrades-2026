@@ -1,0 +1,36 @@
+@import './base.css';
+
+:root {
+  --accent: hsla(160, 100%, 37%, 1);
+  --accent-bg: hsla(160, 100%, 37%, 0.12);
+  --accent-border: hsla(160, 100%, 37%, 0.5);
+}
+
+#app {
+  max-width: 1126px;
+  margin: 0 auto;
+  font-weight: normal;
+}
+
+/* Shared by App.vue and StudentGrades.vue */
+th,
+td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+}
+
+th {
+  color: var(--color-heading);
+  font-weight: 600;
+}
+
+button {
+  padding: 4px 12px;
+  font: inherit;
+  color: var(--color-heading);
+  background: var(--accent-bg);
+  border: 1px solid var(--accent-border);
+  border-radius: 6px;
+  cursor: pointer;
+}
